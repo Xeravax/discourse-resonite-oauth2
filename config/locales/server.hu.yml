@@ -1,0 +1,40 @@
+# WARNING: Never edit this file.
+# It will be overwritten when translations are pulled from Crowdin.
+#
+# To work with us on translations, join this project:
+# https://translate.discourse.org/
+
+hu:
+  login:
+    authenticator_error_fetch_user_details: "Nem sikerült lekérni a felhasználói adatokat. Van aktív fiókja?"
+  site_settings:
+    resonite_oauth2_enabled: "Az egyéni OAuth2 engedélyezett"
+    resonite_oauth2_client_id: "Kliensazonosító az egyéni OAuth2-höz"
+    resonite_oauth2_client_secret: "Kliens titka az egyéni OAuth2-höz"
+    resonite_oauth2_authorize_url: "Az OAuth2 engedélyezési URL-je"
+    resonite_oauth2_authorize_signup_url: '(nem kötelező) A „Regisztráció” gomb használatakor használt alternatív engedélyezési URL'
+    resonite_oauth2_token_url: "Az OAuth2 token webcíme"
+    resonite_oauth2_token_url_method: "A Token webcímének lekéréséhez használt módszer"
+    resonite_oauth2_callback_user_id_path: "Útvonal a token válaszában a felhasználói azonosítóhoz. Például params.info.uuid"
+    resonite_oauth2_callback_user_info_paths: "Útvonalak a token válaszában más felhasználói tulajdonságokhoz. A támogatott tulajdonságok: name, username, email, email_verified és avatar. A formátuma tulajdonság:útvonal, például: name:params.info.name"
+    resonite_oauth2_fetch_user_details: "Felhasználói JSON lekérése az OAuth2-höz"
+    resonite_oauth2_user_json_url: "Az OAuth2 felhasználói JSON-adatainak lekérésére szolgáló URL (megjegyzés: az :id részt az OAuth-hívás által visszaadott azonosítóra, a :token részt pedig a token-azonosítóra cseréljük ki)."
+    resonite_oauth2_user_json_url_method: "A felhasználói JSON URL lekéréséhez használt módszer"
+    resonite_oauth2_json_user_id_path: "Az OAuth2 User JSON fájlban található felhasználói azonosító elérési útja. Pl.: user.id"
+    resonite_oauth2_json_username_path: "Az OAuth2 User JSON fájlban található felhasználó elérési útja. Pl.: user.username"
+    resonite_oauth2_json_name_path: "Az OAuth2 User JSON fájlban található teljes felhasználói név elérési útja. Pl.: user.name.full"
+    resonite_oauth2_json_email_path: "Az OAuth2 User JSON fájlban található felhasználó email címének elérési útja. Pl.: user.email"
+    resonite_oauth2_json_email_verified_path: "Az OAuth2 felhasználói JSON-ban az e-mail ellenőrzési állapotához vezető útvonal (pl. user.email.verified). Az resonite_oauth2_email_verified beállítást ki kell kapcsolni ahhoz, hogy ez a mező érvénybe lépjen."
+    resonite_oauth2_json_avatar_path: "Az OAuth2 User JSON fájlban található felhasználó profilképének elérési útja. Pl.: user.avatar_url"
+    resonite_oauth2_email_verified: "Jelölje be ezt, ha az OAuth2-oldal már megerősítette az e-mail-címet."
+    resonite_oauth2_overrides_email: "A Discourse e-mail-cím felülírása a távoli e-mail-címmel minden bejelentkezéskor. Ugyanúgy működik, mint az auth_overrides_email beállítás, de kifejezetten az OAuth2-alapú bejelentkezésekre vonatkozik."
+    resonite_oauth2_send_auth_header: "Ügyfél-hitelesítő adatok küldése a HTTP Authorization fejlécben."
+    resonite_oauth2_send_auth_body: "Ügyfél hitelesítő adatainak küldése a kérés törzsében"
+    resonite_oauth2_debug_auth: "Tartalmazzon gazdag hibakeresési információkat a naplókban"
+    resonite_oauth2_authorize_options: "Hitelesítéskor kérje a következő opciókat"
+    resonite_oauth2_scope: "Hitelesítéskor kérje a hatókört"
+    resonite_oauth2_button_title: "Az OAuth2 gomb szövege"
+    resonite_oauth2_allow_association_change: Lehetővé teszi a felhasználók számára, hogy leválasszák, majd újra összekapcsolják Discourse-fiókjukat az OAuth2 szolgáltatóval.
+    resonite_oauth2_disable_csrf: "CSRF-ellenőrzés letiltása"
+    errors:
+      resonite_oauth2_fetch_user_details: "Az resonite_oauth2_callback_user_id_path paraméternek jelen kell lennie az resonite_oauth2_fetch_user_details letiltásához."

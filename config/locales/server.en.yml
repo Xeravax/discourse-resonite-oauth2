@@ -1,0 +1,36 @@
+en:
+  login:
+    authenticator_error_fetch_user_details: "Could not retrieve your user details. Do you have an active account?"
+
+  site_settings:
+    resonite_oauth2_enabled: "Resonite login is enabled"
+    resonite_oauth2_client_id: "Resonite OAuth2 client ID"
+    resonite_oauth2_client_secret: "Resonite OAuth2 client secret"
+    resonite_oauth2_authorize_url: "Authorization URL"
+    resonite_oauth2_authorize_signup_url: '(optional) Alternative authorization URL used when the "Sign Up" button is used'
+    resonite_oauth2_token_url: "Token URL"
+    resonite_oauth2_token_url_method: "Method used to fetch the token URL"
+    resonite_oauth2_callback_user_id_path: "Path in the token response to the user id (e.g. params.info.uuid). For OpenIddict with the openid scope, use id_token.sub to read the subject from the id_token JWT."
+    resonite_oauth2_callback_user_info_paths: "Paths in the token response to other user properties. Supported properties are name, username, email, email_verified and avatar. Format is property:path, eg: name:params.info.name"
+    resonite_oauth2_fetch_user_details: "Fetch user JSON after token exchange"
+    resonite_oauth2_user_json_url: "URL to fetch user JSON (replace :id and :token in the URL as needed)"
+    resonite_oauth2_user_json_url_method: "Method used to fetch the user JSON URL"
+    resonite_oauth2_json_user_id_path: "Path in the user JSON to the user id. eg: user.id"
+    resonite_oauth2_json_username_path: "Path in the user JSON to the username. eg: user.username"
+    resonite_oauth2_json_name_path: "Path in the user JSON to the user's full name. eg: user.name.full"
+    resonite_oauth2_json_email_path: "Path in the user JSON to the user's email. eg: user.email"
+    resonite_oauth2_json_email_verified_path: "Path in the user JSON to email verification state. resonite_oauth2_email_verified must be disabled for this setting to have any effect"
+    resonite_oauth2_json_avatar_path: "Path in the user JSON to the user's avatar. eg: user.avatar_url"
+    resonite_oauth2_email_verified: "Check this if the identity provider has verified the email"
+    resonite_oauth2_overrides_email: "Override the Discourse email with the remote email on every login (Resonite-specific)."
+    resonite_oauth2_send_auth_header: "Send client credentials in an HTTP Authorization header"
+    resonite_oauth2_send_auth_body: "Send client credentials in the request body"
+    resonite_oauth2_debug_auth: "Include rich debugging information in your logs"
+    resonite_oauth2_authorize_options: "When authorizing request these options"
+    resonite_oauth2_scope: "OAuth scopes to request"
+    resonite_oauth2_button_title: "The text for the Resonite login button"
+    resonite_oauth2_allow_association_change: Allow users to disconnect and reconnect their Discourse accounts from Resonite
+    resonite_oauth2_disable_csrf: "Disable CSRF check"
+
+    errors:
+      resonite_oauth2_fetch_user_details: "resonite_oauth2_callback_user_id_path must be present to disable resonite_oauth2_fetch_user_details"

@@ -1,0 +1,100 @@
+login:
+  resonite_oauth2_enabled:
+    default: false
+    client: true
+    area: "resonite_oauth2"
+  resonite_oauth2_client_id:
+    default: ""
+    area: "resonite_oauth2"
+  resonite_oauth2_client_secret:
+    default: ""
+    secret: true
+    area: "resonite_oauth2"
+  resonite_oauth2_authorize_url:
+    default: "https://account.resonite.com/connect/authorize"
+    area: "resonite_oauth2"
+  resonite_oauth2_authorize_signup_url:
+    default: ""
+    area: "resonite_oauth2"
+  resonite_oauth2_token_url:
+    default: "https://account.resonite.com/connect/token"
+    area: "resonite_oauth2"
+  resonite_oauth2_token_url_method:
+    default: "POST"
+    type: enum
+    choices:
+      - GET
+      - POST
+      - PUT
+    area: "resonite_oauth2"
+  resonite_oauth2_callback_user_id_path:
+    default: "id_token.sub"
+    area: "resonite_oauth2"
+  resonite_oauth2_callback_user_info_paths:
+    type: list
+    default: "id"
+    area: "resonite_oauth2"
+  resonite_oauth2_fetch_user_details:
+    default: true
+    validator: "ResoniteOauth2FetchUserDetailsValidator"
+    area: "resonite_oauth2"
+  resonite_oauth2_user_json_url:
+    default: "https://account.resonite.com/connect/userinfo"
+    area: "resonite_oauth2"
+  resonite_oauth2_user_json_url_method:
+    default: "GET"
+    type: enum
+    choices:
+      - GET
+      - POST
+    area: "resonite_oauth2"
+  resonite_oauth2_json_user_id_path:
+    default: "sub"
+    area: "resonite_oauth2"
+  resonite_oauth2_json_username_path:
+    default: "preferred_username"
+    area: "resonite_oauth2"
+  resonite_oauth2_json_name_path:
+    default: "name"
+    area: "resonite_oauth2"
+  resonite_oauth2_json_email_path:
+    default: "email"
+    area: "resonite_oauth2"
+  resonite_oauth2_json_email_verified_path:
+    default: "email_verified"
+    area: "resonite_oauth2"
+  resonite_oauth2_json_avatar_path:
+    default: "picture"
+    area: "resonite_oauth2"
+  resonite_oauth2_email_verified:
+    default: false
+    area: "resonite_oauth2"
+  resonite_oauth2_overrides_email:
+    default: false
+    area: "resonite_oauth2"
+  resonite_oauth2_send_auth_header:
+    default: true
+    area: "resonite_oauth2"
+  resonite_oauth2_send_auth_body:
+    default: true
+    area: "resonite_oauth2"
+  resonite_oauth2_debug_auth:
+    default: false
+    area: "resonite_oauth2"
+  resonite_oauth2_authorize_options:
+    default: "scope"
+    type: list
+    area: "resonite_oauth2"
+  resonite_oauth2_scope:
+    default: "openid profile email offline_access"
+    area: "resonite_oauth2"
+  resonite_oauth2_button_title:
+    default: "with Resonite"
+    client: true
+    area: "resonite_oauth2"
+  resonite_oauth2_allow_association_change:
+    default: false
+    area: "resonite_oauth2"
+  resonite_oauth2_disable_csrf:
+    default: false
+    hidden: true

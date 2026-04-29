@@ -1,0 +1,13 @@
+en:
+  js:
+    login:
+      resonite_oauth2:
+        name: "Resonite"
+    admin:
+      site_settings:
+        categories:
+          discourse_resonite_oauth2: "Resonite login"
+      config:
+        login:
+          sub_pages:
+            resonite_oauth2: "Resonite"

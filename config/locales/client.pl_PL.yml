@@ -1,0 +1,19 @@
+# WARNING: Never edit this file.
+# It will be overwritten when translations are pulled from Crowdin.
+#
+# To work with us on translations, join this project:
+# https://translate.discourse.org/
+
+pl_PL:
+  js:
+    login:
+      resonite_oauth2:
+        name: "OAuth2"
+    admin:
+      site_settings:
+        categories:
+          discourse_resonite_oauth2: "Logowanie OAuth2"
+      config:
+        login:
+          sub_pages:
+            resonite_oauth2: "OAuth2"
